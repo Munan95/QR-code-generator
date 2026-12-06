@@ -89,7 +89,7 @@ const HomePage = () => {
 
   return (
     <section className="flex min-h-screen items-center justify-center bg-emerald-50/10 p-4">
-      <div className="flex w-full max-w-4xl flex-col gap-6">
+      <div className="flex w-full max-w-5xl flex-col gap-6">
         {/* Page heading */}
         <div className="flex items-start gap-3">
           <div className="mt-1 shrink-0 bg-emerald-100/70 p-2.5 rounded-xl">
@@ -105,9 +105,9 @@ const HomePage = () => {
         </div>
 
         {/* Main card */}
-        <div className="grid w-full gap-4 rounded-xl border border-gray-300 bg-gray-50/50 p-3 lg:grid-cols-2">
+        <div className="grid w-full gap-4 rounded-xl border border-gray-300 bg-gray-50 p-7 lg:grid-cols-[1.4fr_1fr]">
           {/* Preview + export */}
-          <div className="order-2 flex flex-col gap-3 lg:order-1">
+          <div className="w-full max-w-3xl order-2 flex flex-col gap-3 lg:order-1">
             <div className="flex items-start justify-between">
               <div>
                 <p className="text-base font-semibold text-slate-800">QR Code Preview</p>
@@ -120,8 +120,8 @@ const HomePage = () => {
               </span>
             </div>
 
-            <div className="flex flex-col items-center gap-3 rounded-xl border border-gray-300 bg-gray-100 p-6">
-              <div className="flex aspect-square w-full max-w-60 items-center justify-center rounded-xl border border-gray-300 bg-white p-3">
+            <div className="flex flex-col items-center gap-3 rounded-xl border border-slate-200 shadow-sm bg-gray-50 px-20 py-7">
+              <div className="flex aspect-square w-full max-w-60 items-center justify-center rounded-xl border border-slate-200 shadow-sm bg-white p-5">
                 {png ? (
                   <img src={png} alt="Generated QR code" className="h-full w-full" />
                 ) : (
@@ -135,7 +135,7 @@ const HomePage = () => {
               </p>
             </div>
 
-            <div className="flex flex-col gap-3 rounded-xl border border-gray-300 bg-gray-100 p-3">
+            <div className="flex flex-col gap-3 rounded-xl border border-slate-200 shadow-sm bg-gray-50 p-5">
               <div>
                 <p className="text-base font-semibold text-slate-800">Export QR Code</p>
                 <p className="text-xs text-slate-500">
@@ -164,7 +164,7 @@ const HomePage = () => {
           </div>
 
           {/* Input card */}
-          <div className="order-1 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:order-2">
+          <div className="max-w-md order-1 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:order-2">
             <div
               role="tablist"
               aria-label="QR code content type"
