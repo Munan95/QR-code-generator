@@ -135,7 +135,7 @@ const HomePage = () => {
               </p>
             </div>
 
-            <div className="flex flex-col gap-3 rounded-xl border border-slate-200 shadow-sm bg-gray-50 p-5">
+            <div className="flex flex-col gap-3 rounded-xl border border-slate-200 shadow-sm bg-gray-50 p-5 mt-1">
               <div>
                 <p className="text-base font-semibold text-slate-800">Export QR Code</p>
                 <p className="text-xs text-slate-500">
