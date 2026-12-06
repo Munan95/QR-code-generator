@@ -88,7 +88,7 @@ const HomePage = () => {
   const clear = () => (tab === "link" ? setUrl("") : setText(""));
 
   return (
-    <section className="flex min-h-screen items-center justify-center bg-emerald-100 p-4">
+    <section className="flex min-h-screen items-center justify-center bg-emerald-50/10 p-4">
       <div className="flex w-full max-w-4xl flex-col items-center gap-6">
         {/* Page heading */}
         <div className="flex items-start gap-3">
