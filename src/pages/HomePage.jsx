@@ -89,13 +89,15 @@ const HomePage = () => {
 
   return (
     <section className="flex min-h-screen items-center justify-center bg-emerald-50/10 p-4">
-      <div className="flex w-full max-w-4xl flex-col items-center gap-6">
+      <div className="flex w-full max-w-4xl flex-col gap-6">
         {/* Page heading */}
         <div className="flex items-start gap-3">
-          <QrCode size={36} strokeWidth={1.25} className="mt-1 shrink-0 text-emerald-800" />
+          <div className="mt-1 shrink-0 bg-emerald-100/70 p-2.5 rounded-xl">
+            <QrCode size={30} strokeWidth={1.25} className="text-emerald-900" />
+          </div>
           <div className="flex flex-col gap-2">
             <h1 className="text-3xl font-bold text-slate-900 sm:text-4xl">QR Code Generator</h1>
-            <p className="max-w-xl text-base text-slate-600 sm:text-lg">
+            <p className="max-w-xl text-sm text-slate-600 sm:text-lg">
               Generate customizable QR codes from URLs or text and download them as
               high-quality PNG or SVG images.
             </p>
@@ -103,7 +105,7 @@ const HomePage = () => {
         </div>
 
         {/* Main card */}
-        <div className="grid w-full gap-4 rounded-xl border border-gray-300 bg-gray-50 p-3 lg:grid-cols-2">
+        <div className="grid w-full gap-4 rounded-xl border border-gray-300 bg-gray-50/50 p-3 lg:grid-cols-2">
           {/* Preview + export */}
           <div className="order-2 flex flex-col gap-3 lg:order-1">
             <div className="flex items-start justify-between">
@@ -194,7 +196,7 @@ const HomePage = () => {
                   Enter the website you want to convert into a QR code.
                 </p>
 
-                <label htmlFor={`${id}-url`} className="mt-5 block text-base font-semibold text-slate-800">
+                <label htmlFor={`${id}-url`} className="mt-5 block text-base font-semibold text-slate-700">
                   Enter URL
                 </label>
                 <input
@@ -231,7 +233,7 @@ const HomePage = () => {
                   value={text}
                   onChange={(e) => setText(e.target.value)}
                   placeholder={
-                    "Wi-Fi password: sunflower-42\nOffice: 2nd floor, Green House\nMenu: https://example.com/menu\nEmail: hello@example.com"
+                    "Wi-Fi password: 123456\nOffice: 5th floor, Mascot Tower\nMenu: https://example.com/menu\nEmail: hello@example.com"
                   }
                   className={`${fieldClass} resize-y`}
                 />
@@ -248,7 +250,7 @@ const HomePage = () => {
               type="button"
               onClick={clear}
               disabled={!value}
-              className="mt-4 w-full rounded-lg border border-slate-200 py-3 text-base font-medium text-slate-700 transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:text-slate-400 disabled:hover:bg-transparent"
+              className="mt-4 w-full rounded-lg border border-slate-300 py-3 text-base font-semibold text-slate-700 transition-colors hover:bg-slate-100 disabled:cursor-not-allowed disabled:text-slate-400 disabled:hover:bg-transparent"
             >
               {tab === "link" ? "Clear URL" : "Clear text"}
             </button>
